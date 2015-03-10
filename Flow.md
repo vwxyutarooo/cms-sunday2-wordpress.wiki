@@ -34,8 +34,8 @@
         - GitHub
         - GitHub Flow
         - vccw
-    - 宮崎
         - gulp
+    - 宮崎
         - Bower
         - Jade
         - _s
