@@ -31,8 +31,7 @@
     - 羽野
         - Sketch App
         - git
-        - GitHub
-        - GitHub Flow
+        - GitHub + GitHub Flow
         - vccw
         - gulp
     - 宮崎
